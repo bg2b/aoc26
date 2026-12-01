@@ -35,3 +35,21 @@ problem unusually fun.  Each of these problems is either ⭐
 (recommended) or ⭐⭐ (highly recommended).
 
 None so far...
+
+## Other years
+
+These are my AoC repositories for previous years (all C++, mostly the
+same format as this year).  Years that I thought were more fun are
+rated with ⭐ or ⭐⭐.
+
++ [2025](https://github.com/bg2b/aoc25) ⭐
++ [2024](https://github.com/bg2b/aoc24) ⭐ to ⭐⭐
++ [2023](https://github.com/bg2b/aoc23) ⭐⭐
++ [2022](https://github.com/bg2b/aoc22) ⭐⭐
++ [2021](https://github.com/bg2b/aoc21) ⭐
++ [2020](https://github.com/bg2b/aoc20)
++ [2019](https://github.com/bg2b/aoc19) ⭐⭐
++ [2018](https://github.com/bg2b/aoc18) ⭐⭐
++ [2017](https://github.com/bg2b/aoc17) ⭐
++ [2016](https://github.com/bg2b/aoc16) ⭐
++ [2015](https://github.com/bg2b/aoc15)
